@@ -1,0 +1,6 @@
+{
+  "name": "WiFi Finder",
+  "description": "Scan Wi-Fi QR codes or decode Wi-Fi QR text to instantly inspect network SSIDs, passwords, and security details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

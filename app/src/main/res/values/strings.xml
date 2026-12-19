@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">WiFi Finder</string>
+
+    <!-- Header & Subtitle -->
+    <string name="subtitle_hi">अपने Wi-Fi QR कोड की जानकारी देखें</string>
+    <string name="subtitle_en">Inspect your Wi-Fi QR code details</string>
+    <string name="lang_toggle_hi">EN</string>
+    <string name="lang_toggle_en">हिंदी</string>
+    <string name="cd_toggle_language">Switch language between Hindi and English</string>
+
+    <!-- Tabs / Modes -->
+    <string name="tab_camera_hi">कैमरा स्कैन</string>
+    <string name="tab_camera_en">Camera Scan</string>
+    <string name="tab_text_hi">QR टेक्स्ट</string>
+    <string name="tab_text_en">QR Text</string>
+
+    <!-- Camera Scanner Card -->
+    <string name="scan_card_title_hi">QR कोड स्कैन करें</string>
+    <string name="scan_card_title_en">Scan QR Code</string>
+    <string name="btn_start_camera_hi">कैमरा चालू करें</string>
+    <string name="btn_start_camera_en">Start Camera</string>
+    <string name="btn_stop_camera_hi">कैमरा बंद करें</string>
+    <string name="btn_stop_camera_en">Stop Camera</string>
+    <string name="btn_pick_gallery_hi">गैलरी से QR चुनें</string>
+    <string name="btn_pick_gallery_en">Scan from Photo</string>
+    <string name="status_camera_idle_hi">कैमरा या गैलरी से Wi-Fi QR कोड स्कैन करें</string>
+    <string name="status_camera_idle_en">Scan a Wi-Fi QR code with camera or from a photo</string>
+    <string name="status_camera_scanning_hi">QR कोड कैमरे के सामने रखें</string>
+    <string name="status_camera_scanning_en">Point camera at a Wi-Fi QR code</string>
+    <string name="status_scan_complete_hi">स्कैन पूरा हुआ</string>
+    <string name="status_scan_complete_en">Scan complete</string>
+    <string name="status_camera_denied_hi">कैमरा अनुमति नहीं मिली। कृपया सेटिंग्स से अनुमति दें या QR टेक्स्ट डालें।</string>
+    <string name="status_camera_denied_en">Camera permission denied. Grant access in settings or paste QR text.</string>
+    <string name="status_camera_error_hi">कैमरा शुरू नहीं हो पाया। QR टेक्स्ट या फोटो चुनकर प्रयास करें।</string>
+    <string name="status_camera_error_en">Unable to start camera. Try photo scan or QR text input.</string>
+    <string name="status_gallery_no_qr_hi">चयनित फोटो में कोई Wi-Fi QR कोड नहीं मिला</string>
+    <string name="status_gallery_no_qr_en">No valid Wi-Fi QR code found in the selected photo</string>
+    <string name="status_non_wifi_qr_hi">यह QR कोड Wi-Fi नेटवर्क का नहीं है</string>
+    <string name="status_non_wifi_qr_en">Scanned QR code is not a Wi-Fi network payload</string>
+    <string name="btn_open_settings_hi">सेटिंग्स खोलें</string>
+    <string name="btn_open_settings_en">Open Settings</string>
+
+    <!-- Text Input Card -->
+    <string name="text_card_title_hi">QR टेक्स्ट डालें</string>
+    <string name="text_card_title_en">Enter QR Text</string>
+    <string name="qr_input_placeholder_hi">WiFi QR का टेक्स्ट यहाँ डालें (जैसे WIFI:T:WPA;S:Home;P:1234;;)</string>
+    <string name="qr_input_placeholder_en">Paste WiFi QR text here (e.g. WIFI:T:WPA;S:Home;P:1234;;)</string>
+    <string name="btn_decode_qr_hi">पासवर्ड देखें</string>
+    <string name="btn_decode_qr_en">View Password</string>
+    <string name="btn_paste_hi">पेस्ट</string>
+    <string name="btn_paste_en">Paste</string>
+    <string name="btn_clear_hi">साफ़ करें</string>
+    <string name="btn_clear_en">Clear</string>
+    <string name="error_invalid_qr_hi">सही Wi-Fi QR टेक्स्ट डालें (WIFI: से शुरू होना चाहिए)</string>
+    <string name="error_invalid_qr_en">Please enter valid Wi-Fi QR text (must start with WIFI:)</string>
+
+    <!-- Result Card -->
+    <string name="result_card_title_hi">Wi-Fi की जानकारी</string>
+    <string name="result_card_title_en">Wi-Fi Details</string>
+    <string name="label_ssid_hi">Wi-Fi नाम</string>
+    <string name="label_ssid_en">Wi-Fi Name (SSID)</string>
+    <string name="label_password_hi">पासवर्ड</string>
+    <string name="label_password_en">Password</string>
+    <string name="label_security_hi">सुरक्षा</string>
+    <string name="label_security_en">Security</string>
+    <string name="label_hidden_hi">हिडन नेटवर्क</string>
+    <string name="label_hidden_en">Hidden Network</string>
+    <string name="value_empty_placeholder">--</string>
+    <string name="value_no_password_hi">इस नेटवर्क में पासवर्ड नहीं है या QR में नहीं दिया गया</string>
+    <string name="value_no_password_en">No password on this network or not provided in QR</string>
+    <string name="value_open_network_hi">खुला नेटवर्क (Open)</string>
+    <string name="value_open_network_en">Open Network</string>
+    <string name="value_hidden_yes_hi">हाँ</string>
+    <string name="value_hidden_yes_en">Yes</string>
+    <string name="empty_result_tip_hi">अभी कोई QR कोड स्कैन नहीं हुआ है। ऊपर से कैमरा स्कैन करें या टेक्स्ट डालें।</string>
+    <string name="empty_result_tip_en">No QR decoded yet. Scan with camera, pick a photo, or paste QR text.</string>
+
+    <!-- Actions & Feedback -->
+    <string name="action_copy_password_hi">पासवर्ड कॉपी</string>
+    <string name="action_copy_password_en">Copy Password</string>
+    <string name="action_copy_ssid_hi">नाम कॉपी</string>
+    <string name="action_copy_ssid_en">Copy SSID</string>
+    <string name="action_wifi_settings_hi">Wi-Fi सेटिंग्स</string>
+    <string name="action_wifi_settings_en">Wi-Fi Settings</string>
+    <string name="action_share_hi">साझा करें</string>
+    <string name="action_share_en">Share</string>
+    <string name="toast_copied_ssid_hi">Wi-Fi नाम कॉपी हो गया</string>
+    <string name="toast_copied_ssid_en">Wi-Fi name copied</string>
+    <string name="toast_copied_pass_hi">पासवर्ड कॉपी हो गया</string>
+    <string name="toast_copied_pass_en">Password copied</string>
+    <string name="toast_clipboard_empty_hi">क्लिपबोर्ड खाली है</string>
+    <string name="toast_clipboard_empty_en">Clipboard is empty</string>
+
+    <!-- Recent Session Scans -->
+    <string name="recent_scans_title_hi">हाल के स्कैन (इस सत्र)</string>
+    <string name="recent_scans_title_en">Recent Scans (Session)</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_wifi_logo">WiFi Finder Emblem</string>
+    <string name="cd_toggle_flash">Toggle Flashlight</string>
+    <string name="cd_toggle_password_visibility">Toggle Password Visibility</string>
+    <string name="cd_copy_ssid">Copy Wi-Fi Name</string>
+    <string name="cd_copy_password">Copy Wi-Fi Password</string>
+    <string name="cd_close_camera">Close Camera</string>
+</resources>
